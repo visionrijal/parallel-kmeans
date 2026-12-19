@@ -1,0 +1,9 @@
+# build outputs
+kmeans_seq
+kmeans_omp
+kmeans_mpi
+*.o
+__pycache__/
+
+# local benchmark output
+results/
