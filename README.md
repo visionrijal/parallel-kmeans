@@ -141,3 +141,7 @@ src/       common.c/.h (generator, distance, update), kmeans_seq.c, kmeans_omp.c
 scripts/   correctness tests, benchmark runner, parsing and plotting
 Makefile
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
